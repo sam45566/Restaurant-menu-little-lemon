@@ -1,0 +1,64 @@
+* {
+    font-family: "Impact", "Arial Black", "Trebuchet MS", sans-serif;
+    box-sizing: border-box;
+}
+
+.menu, .item-11 {
+    text-align: center;
+    color: #FF007F;
+}
+
+.item-11 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #39FF14;
+}
+
+.menu-container {
+    max-width: 800px;
+    margin: 0 auto; 
+    display: flex;
+    justify-content: center;
+    background-color: #120136;
+}
+
+.section {
+    padding: 10px;
+    flex: 1;
+}
+
+.label {
+    font-weight: bold;
+    display: inline-block;
+    color: #FFFFFF;
+}
+
+.description {
+    font-family: "Courier New", Courier, monospace;
+    font-style: italic;
+    border-top: 2px solid #00FFFF;
+    margin-top: 5px;
+    color: #FFFFFF;
+}
+
+.item-name {
+    margin: 25px;
+    font-size: 12px;
+}
+
+b {
+    float: right;
+    color: #00FFFF;
+}
+
+div > h3 {
+    font-family: "Comic Sans MS", "Chalkboard SE", sans-serif;
+    font-size: 20px;
+    margin: 20px;
+    text-align: center;
+    color: #FF007F;
+}
+
+.label + .low {
+    color: #FFF000;
+}
